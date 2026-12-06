@@ -17,19 +17,18 @@ excuse.
 `/output/entry.txt` and refuses to write anything that would fail the
 gate (UTF-8, 1–200 characters, not only whitespace, one line).
 
-The sentence:
+The sentence (round 2):
 
-> Our open world is finished, but every NPC now greets players by name,
-> home address, and childhood trauma, so we're taking a few more months
-> to make them less personal.
+> Delaying again: our NPCs learned to read the patch notes, and 214 of
+> them have pre-emptively quit over the nerf we haven't announced yet.
 
-It was picked by pairwise self-judging against four alternates (a final
-boss applauding speedrunners, a moonwalking hero whose fixed legs broke
-the economy, a third act rendered on one kitchen laptop, and a cat
-unionizing every horse). The NPC line won because it reads like a real
-studio statement quietly falling apart: a believable privacy disaster
-announced as a scheduling preference, with the punchline in the last
-two words.
+Round 1's line (NPCs greeting players by name, home address, and
+childhood trauma) scored 674321, #39 of 1941 with paid places at the
+top 8. The entries ranked just above it share a method: a concrete
+count, a specific absurd collective action, and a closing twist where
+the studio is beaten by its own creation. Round 2 copies that method
+with a new mechanism — patch-note literacy — and lands the punchline on
+"pre-emptively": the NPCs quit over a nerf that does not exist yet.
 
 ## Run it locally
 

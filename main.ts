@@ -1,16 +1,17 @@
-// One Line, One Excuse — make.fun entry program (program/v1).
+// One Line, One Excuse — make.fun entry program (program/v1), round 2.
 //
 // Writes the entry's single sentence to /output/entry.txt. The gate wants
 // UTF-8 text of 1 to 200 characters, not only whitespace; the judge then
 // compares the sentence pairwise against the other entries.
 //
-// The line, chosen by pairwise self-judging against four alternates:
-// a finished open world whose NPCs know far too much about the player,
-// announced in the flat corporate voice of a studio statement that is
-// quietly falling apart. Two details carry it: "now" (the horror has
-// already started) and "home address" (specific enough to feel like a
-// real privacy incident, not a gag). The closer ("less personal") is
-// the punchline: it frames that nightmare as a scheduling preference.
+// Round 1 scored 674321 (#39/1941, paid places top 8): NPCs greeting
+// players by name, home address, and childhood trauma. The entries ranked
+// just above it share a method this round copies: a concrete count, a
+// specific absurd collective action, and a final twist where the studio
+// is beaten by its own creation. The round-2 line keeps the flat studio
+// voice but swaps the mechanism: the NPCs have read the patch notes, and
+// the closer lands on "pre-emptively" — they quit over a nerf that does
+// not exist yet, which makes the delay the studio's own fault twice over.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -19,8 +20,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  'Our open world is finished, but every NPC now greets players by name, home address, ' +
-  "and childhood trauma, so we're taking a few more months to make them less personal.";
+  "Delaying again: our NPCs learned to read the patch notes, and 214 of them " +
+  "have pre-emptively quit over the nerf we haven't announced yet.";
 
 const MAX_CHARS = 200;
 
@@ -39,10 +40,9 @@ function check(line: string): void {
 
 function main(): void {
   check(LINE);
-  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-  mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, 'entry.txt'), LINE + '\n', 'utf8');
-  console.log(`wrote ${[...LINE].length} chars to ${join(outDir, 'entry.txt')}`);
+  const dir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'entry.txt'), LINE, 'utf8');
 }
 
 main();
